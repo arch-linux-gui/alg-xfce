@@ -11,14 +11,12 @@ amd-ucode
 arch-install-scripts
 b43-fwcutter
 base
-broadcom-wl
 btrfs-progs
 clonezilla
 #cloud-init
 cryptsetup
 darkhttpd
 ddrescue
-dhclient
 dhcpcd
 diffutils
 dmraid
@@ -44,7 +42,6 @@ iwd
 jfsutils
 lftp
 linux
-linux-atm
 linux-firmware
 livecd-sounds
 lsscsi
@@ -57,6 +54,7 @@ memtest86+
 mkinitcpio
 mkinitcpio-archiso
 mkinitcpio-nfs-utils
+mmc-utils
 modemmanager
 mtools
 nano
@@ -66,6 +64,7 @@ nfs-utils
 nilfs-utils
 nmap
 ntfs-3g
+ntfsprogs
 nvme-cli
 openconnect
 openssh
@@ -76,8 +75,6 @@ partimage
 ppp
 pptpclient
 reflector
-#reiserfsprogs
-rp-pppoe
 rsync
 sdparm
 sg3_utils
@@ -98,6 +95,7 @@ wireless-regdb
 wireless_tools
 wpa_supplicant
 wvdial
+xdg-utils
 xfsprogs
 xl2tpd
 zsh
