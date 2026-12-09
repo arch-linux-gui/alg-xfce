@@ -106,6 +106,7 @@ lightdm-gtk-greeter
 xdg-user-dirs
 bash-completion
 networkmanager
+linux-headers
 network-manager-applet
 base-devel
 pacman-contrib
