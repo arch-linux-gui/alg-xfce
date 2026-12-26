@@ -151,7 +151,6 @@ os-prober
 
 #browser
 firefox
-alg-firefox-settings
 
 #media player
 vlc
